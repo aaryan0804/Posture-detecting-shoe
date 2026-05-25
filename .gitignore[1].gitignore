@@ -1,0 +1,25 @@
+# ── MicroPython / ESP32 ──────────────────────────────────
+*.pyc
+__pycache__/
+
+# ── Thonny IDE ───────────────────────────────────────────
+.thonny/
+*.thonny
+
+# ── ampy / rshell temp files ─────────────────────────────
+*.mpy
+
+# ── Serial / flash logs ──────────────────────────────────
+*.log
+*.bin
+
+# ── OS files ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── VS Code ──────────────────────────────────────────────
+.vscode/
+
+# ── Virtual environments (if any Python tooling used) ────
+venv/
+.env
